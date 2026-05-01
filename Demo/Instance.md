@@ -5,8 +5,10 @@
 # ── Héritage ────────────────────────────────────────────────────────────────
 # Le Form et les paramètres BlaBla sont importés par référence de fichier.
 # Dans un déploiement Cmacc, on utiliserait :
-#   Form=[FR-BlaBla-ConvHeberg/Form/0.md]
-#   Asso=[FR-BlaBla-ConvHeberg/Asso/BlaBla.md]
+#JGH - removed leading "# " and prefixes. Now it renders well.
+
+=[FR-BlaBla-ConvHeberg/Form/0.md]
+=[FR-BlaBla-ConvHeberg/Asso/BlaBla.md]
 
 # ── Paramètres de la bénéficiaire (à compléter à chaque admission) ─────────
 
